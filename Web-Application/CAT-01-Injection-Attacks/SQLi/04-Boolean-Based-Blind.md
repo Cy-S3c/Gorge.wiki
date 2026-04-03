@@ -1,15 +1,38 @@
 <p>
-<span style="background:#dc3545;color:#fff;padding:2px 8px;border-radius:3px;font-weight:bold;">CRITICAL</span>&nbsp;
-<span style="background:#6c757d;color:#fff;padding:2px 8px;border-radius:3px;">CWE-89</span>&nbsp;
-<span style="background:#6c757d;color:#fff;padding:2px 8px;border-radius:3px;">CAPEC-7</span>&nbsp;
-<span style="background:#dc3545;color:#fff;padding:2px 8px;border-radius:3px;">CVSS 9.8</span>&nbsp;
-<span style="background:#fd7e14;color:#fff;padding:2px 8px;border-radius:3px;">OWASP A05:2025</span>&nbsp;
-<span style="background:#17a2b8;color:#fff;padding:2px 8px;border-radius:3px;">CWE Top 25: 2019-2025</span>
+<span style="background:#d32f2f;color:#fff;padding:2px 8px;border-radius:3px;font-weight:bold;">CRITICAL</span>&nbsp;
+<span style="background:#f57c00;color:#fff;padding:2px 8px;border-radius:3px;font-weight:bold;">CWE-89</span>&nbsp;
+<span style="background:#7b1fa2;color:#fff;padding:2px 8px;border-radius:3px;font-weight:bold;">CAPEC-7</span>&nbsp;
+<span style="background:#d32f2f;color:#fff;padding:2px 8px;border-radius:3px;font-weight:bold;">CVSS 9.8</span>&nbsp;
+<span style="background:#1565c0;color:#fff;padding:2px 8px;border-radius:3px;font-weight:bold;">OWASP A05:2025</span>
 </p>
 
 # Boolean-Based Blind SQL Injection
 
 **CAT-01 > SQL Injection > Boolean-Based Blind**
+
+---
+
+## Table of Contents
+
+1. [Overview](#overview)
+2. [Understanding From Zero](#understanding-from-zero)
+3. [Attack Surface Identification](#attack-surface-identification)
+4. [How It Works](#how-it-works)
+5. [Detection and Validation](#detection-and-validation)
+6. [Beginner Lab Walkthrough](#beginner-lab-walkthrough)
+7. [Techniques](#techniques)
+8. [Tactics (MITRE ATT&CK Mapping)](#tactics-mitre-attck-mapping)
+9. [Tools](#tools)
+10. [Payload Crafting](#payload-crafting)
+11. [Exploitation (Step-by-Step)](#exploitation-step-by-step)
+12. [Detection Evasion](#detection-evasion)
+13. [Variations and Edge Cases](#variations-and-edge-cases)
+14. [Modern Stack Specifics](#modern-stack-specifics)
+15. [Real-World Examples](#real-world-examples)
+16. [Skill Progression Path](#skill-progression-path)
+17. [Defensive Countermeasures](#defensive-countermeasures)
+18. [References](#references)
+19. [AI Agent Metadata](#ai-agent-metadata)
 
 ---
 
